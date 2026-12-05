@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff5f5">
+  <title>Для Мамули — с днём рождения!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="petal-layer" id="petals" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="На главную"><span class="brand-mark">✿</span> для Мамули</a>
+    <div class="top-actions">
+      <span class="page-count" id="pageCount">01 / 07</span>
+      <button class="sound-button" id="soundButton" aria-label="Включить музыку"><span id="soundIcon">♫</span><span id="soundText">Музыка</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="slide active hero" data-slide="0">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> сегодня особенный день <span></span></p>
+        <h1>С днём рождения,<br><em>мамуля!</em></h1>
+        <p class="lead">Я приготовил для тебя кое-что особенное.<br>Здесь спрятано немного волшебства и очень много любви.</p>
+        <button class="primary-button next-button">Открыть мой подарок <span>↗</span></button>
+        <div class="tiny-note">листай дальше — там всё самое тёплое</div>
+      </div>
+      <div class="hero-art">
+        <div class="sun-halo"></div>
+        <div class="flower flower-a">✿</div><div class="flower flower-b">✽</div>
+        <div class="flower flower-c">❀</div><div class="flower flower-d">✿</div>
+        <div class="heart heart-a">♡</div><div class="heart heart-b">♥</div>
+        <div class="hero-card">
+          <div class="card-ribbon">для самой любимой</div>
+          <div class="bouquet">🌷</div>
+          <div class="hero-card-title">ты — моё<br><i>солнце</i></div>
+          <div class="card-stars">✧　·　✧</div>
+        </div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+      <div class="scroll-hint">ПРОДОЛЖИТЬ <span>↓</span></div>
+    </section>
+
+    <section class="slide" data-slide="1">
+      <div class="section-kicker">01 — несколько важных слов</div>
+      <div class="letter-layout">
+        <div class="letter-side">
+          <div class="mini-flower">✿</div>
+          <p class="script">от всего сердца</p>
+          <h2>Мамуля,<br><em>это тебе.</em></h2>
+          <p class="muted">Не всегда получается сказать всё вслух, поэтому я собрал самые важные слова здесь.</p>
+        </div>
+        <article class="letter-paper">
+          <div class="paper-top">МОЁ ПИСЬМО ТЕБЕ <span>♡</span></div>
+          <p>Мамуля, с днём рождения!</p>
+          <p>Спасибо тебе за заботу, терпение, поддержку и за то, что рядом с тобой даже обычные дни становятся теплее.</p>
+          <p>Я хочу, чтобы ты чаще улыбалась, меньше уставала и всегда находила время для себя. Пусть в твоей жизни будет много поводов радоваться, приятных сюрпризов и людей, которые ценят тебя так же сильно, как я.</p>
+          <p>Ты очень дорога мне. Я тебя люблю! 💗</p>
+          <div class="signature">Твой самый любящий человек <span>♡</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="2">
+      <div class="section-kicker">02 — за что я тебя люблю</div>
+      <div class="center-heading"><p class="script">маленькие и большие причины</p><h2>Ты делаешь мир <em>добрее</em></h2><p class="muted">И вот лишь несколько причин, хотя их намного больше.</p></div>
+      <div class="reason-grid">
+        <article class="reason-card"><span class="reason-icon">☀</span><h3>За тепло</h3><p>Ты умеешь согреть даже одним добрым словом.</p></article>
+        <article class="reason-card"><span class="reason-icon">♡</span><h3>За заботу</h3><p>Ты замечаешь мелочи и всегда стараешься помочь.</p></article>
+        <article class="reason-card"><span class="reason-icon">✿</span><h3>За поддержку</h3><p>С тобой легче верить в себя и пробовать новое.</p></article>
+        <article class="reason-card"><span class="reason-icon">☁</span><h3>За уют</h3><p>Рядом с тобой любое место становится домом.</p></article>
+      </div>
+      <p class="bottom-quote">И это только четыре пункта из бесконечного списка. <span>♡</span></p>
+    </section>
+
+    <section class="slide" data-slide="3">
+      <div class="section-kicker">03 — маленькая игра</div>
+      <div class="game-wrap">
+        <div class="game-intro"><p class="script">проверим интуицию</p><h2>Угадай, что я <em>выбрал?</em></h2><p class="muted">Небольшая игра с приятным финалом. Выбирай то, что кажется правильным!</p></div>
+        <div class="quiz-card" id="choiceGame">
+          <div class="quiz-progress"><span>ВОПРОС 1 ИЗ 3</span><div><i id="choiceProgress"></i></div></div>
+          <h3 id="choiceQuestion">Что я больше всего хочу подарить тебе сегодня?</h3>
+          <div class="choice-options" id="choiceOptions">
+            <button class="choice-option">Большой букет цветов</button>
+            <button class="choice-option">Целый день отдыха</button>
+            <button class="choice-option">Много-много объятий</button>
+          </div>
+          <p class="game-feedback" id="choiceFeedback" aria-live="polite"></p>
+          <button class="text-button hidden" id="choiceNext">Следующий вопрос →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="4">
+      <div class="section-kicker">04 — минутка нежности</div>
+      <div class="wish-layout">
+        <div><p class="script">нажми на сердечко</p><h2>Загадай <em>желание</em></h2><p class="muted">Пусть оно будет самым добрым. А я отправлю ему немного волшебства.</p></div>
+        <div class="wish-box">
+          <button class="big-heart" id="wishButton" aria-label="Отправить желание">♡</button>
+          <p id="wishText">Твоё желание уже почти летит к звёздам…</p>
+          <div class="wish-stars">✧　·　✦　·　✧</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="5">
+      <div class="section-kicker">05 — твой маленький праздник</div>
+      <div class="center-heading"><p class="script">пусть сбудется всё хорошее</p><h2>Я желаю тебе <em>счастья</em></h2><p class="muted">Не одного большого чуда, а множества счастливых моментов каждый день.</p></div>
+      <div class="wishes-grid">
+        <div><span>01</span><p>Крепкого здоровья<br>и спокойствия</p><b>♡</b></div>
+        <div><span>02</span><p>Тёплых встреч<br>и добрых новостей</p><b>✿</b></div>
+        <div><span>03</span><p>Времени на мечты<br>и любимые дела</p><b>☼</b></div>
+        <div><span>04</span><p>Побольше поводов<br>для улыбки</p><b>✧</b></div>
+      </div>
+      <div class="birthday-stamp">С ЛЮБОВЬЮ<br><strong>♡</strong><br>ДЛЯ ТЕБЯ</div>
+    </section>
+
+    <section class="slide final-slide" data-slide="6">
+      <div class="final-glow"></div>
+      <div class="final-content">
+        <div class="final-flower">✿</div>
+        <p class="script">и напоследок самое главное</p>
+        <h2>Я очень<br><em>тебя люблю,</em><br>мамуля!</h2>
+        <p class="final-message">Пусть этот новый год твоей жизни будет светлым, красивым и счастливым. Ты заслуживаешь всего самого прекрасного.</p>
+        <button class="primary-button" id="finalConfetti">Ещё немного волшебства <span>✧</span></button>
+        <p class="final-sign">С днём рождения! <span>♡</span></p>
+      </div>
+      <button class="restart-button" id="restartButton">↺ Посмотреть сначала</button>
+    </section>
+  </main>
+
+  <nav class="navigation" aria-label="Навигация по поздравлению">
+    <button id="prevButton" aria-label="Предыдущий слайд" disabled>←</button>
+    <div class="dots" id="dots"></div>
+    <button id="nextButton" aria-label="Следующий слайд">→</button>
+  </nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
