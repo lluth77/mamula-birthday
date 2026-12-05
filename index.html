@@ -13,6 +13,7 @@
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <div class="petal-layer" id="petals" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
   <header class="topbar">
     <a class="brand" href="#" aria-label="На главную"><span class="brand-mark">✿</span> для Мамули</a>
     <div class="top-actions">
@@ -27,8 +28,8 @@
         <p class="eyebrow"><span></span> сегодня особенный день <span></span></p>
         <h1>С днём рождения,<br><em>мамуля!</em></h1>
         <p class="lead">Я приготовил для тебя кое-что особенное.<br>Здесь спрятано немного волшебства и очень много любви.</p>
-        <button class="primary-button next-button">Открыть мой подарок <span>↗</span></button>
-        <div class="tiny-note">листай дальше — там всё самое тёплое</div>
+        <button class="primary-button next-button" id="openGiftButton">Открыть мой подарок <span>↓</span></button>
+        <div class="tiny-note">нажми — и подарок сам откроется ниже ↓</div>
       </div>
       <div class="hero-art">
         <div class="sun-halo"></div>
